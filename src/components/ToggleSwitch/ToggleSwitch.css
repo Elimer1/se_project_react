@@ -53,3 +53,6 @@
 .toggle-switch__checkbox:checked ~ .toggle-switch__text_C {
   color: white;
 }
+
+/*transform:translateX(...)
+mix-blend-mode: */
