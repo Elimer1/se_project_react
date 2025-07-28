@@ -1,0 +1,51 @@
+.modal__content_confirm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px;
+  gap: 24px;
+  width: 670px;
+  height: 280px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.modal__confirm-text {
+  margin: 0;
+  font-family: "Cabinet Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.2;
+  text-align: center;
+  opacity: 1;
+  font-style: Bold;
+}
+
+.modal__confirm-button,
+.modal__cancel-button {
+  border: none;
+  background-color: transparent;
+  font-family: "Cabinet Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 24px;
+  cursor: pointer;
+}
+
+.modal__confirm-button {
+  color: #ff4d00;
+}
+
+.modal__cancel-button {
+  color: #000;
+}
+
+.modal__confirm-button:hover,
+.modal__cancel-button:hover {
+  opacity: 0.6;
+}
+
+.modal__content_confirm .modal__close {
+  background-image: url("../../assets/blackx.svg");
+}

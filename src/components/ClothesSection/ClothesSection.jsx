@@ -4,7 +4,7 @@ import "./ClothesSection.css";
 function ClothesSection({ onCardClick, clothingItems }) {
   return (
     <div className="clothes-section">
-      <div>
+      <div className="clothes-section__header">
         <p>Your Items</p>
         <button>+ Add New</button>
       </div>

@@ -1,4 +1,15 @@
 .profile {
   display: flex;
-  gap: 100px;
+  padding: 0 40px;
+  gap: 40px;
+  flex-grow: 1;
+}
+
+.profile__sidebar {
+  width: 229px;
+  flex-shrink: 0;
+}
+
+.profile__clothing-items {
+  flex-grow: 1;
 }
