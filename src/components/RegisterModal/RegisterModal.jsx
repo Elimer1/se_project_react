@@ -30,6 +30,8 @@ export default function RegisterModal({
     <ModalWithForm
       title="Sign Up"
       buttonText="Sign Up"
+      secondaryButtonText="or Log In"
+      onSecondaryClick={onSwitchToLogin}
       isOpen={isOpen}
       onClose={onClose}
       onSubmit={handleSubmit}
@@ -85,13 +87,6 @@ export default function RegisterModal({
           onChange={handleChange}
         />
       </label>
-      <button
-        type="button"
-        className="modal__switch-btn"
-        onClick={onSwitchToLogin}
-      >
-        or Log In
-      </button>
     </ModalWithForm>
   );
 }

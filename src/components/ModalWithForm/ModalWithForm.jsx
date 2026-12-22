@@ -1,6 +1,5 @@
-import React from "react";
-
 import "./ModalWithForm.css";
+
 function ModalWithForm({
   children,
   buttonText,
@@ -8,6 +7,8 @@ function ModalWithForm({
   isOpen,
   onClose,
   onSubmit,
+  secondaryButtonText,
+  onSecondaryClick,
 }) {
   return (
     <div className={`modal ${isOpen ? "modal_opened" : ""}`}>
@@ -21,12 +22,24 @@ function ModalWithForm({
           id="modalForm"
         >
           {children}
-          <button type="submit" className="modal__submit">
-            {buttonText}
-          </button>
+          <div className="modal__buttons">
+            <button type="submit" className="modal__submit">
+              {buttonText}
+            </button>
+            {secondaryButtonText && (
+              <button
+                type="button"
+                className="modal__switch-btn"
+                onClick={onSecondaryClick}
+              >
+                {secondaryButtonText}
+              </button>
+            )}
+          </div>
         </form>
       </div>
     </div>
   );
 }
+
 export default ModalWithForm;
