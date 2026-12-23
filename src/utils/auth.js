@@ -1,6 +1,8 @@
 import { checkResponse } from "./api";
 
-const baseUrl = "http://localhost:3001";
+const baseUrl = import.meta.env.PROD
+  ? "https://api.elim-wtwr.chickenkiller.com"
+  : "http://localhost:3001";
 
 function signup({ name, avatar, email, password }) {
   return fetch(`${baseUrl}/signup`, {
